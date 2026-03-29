@@ -51,7 +51,7 @@ or
 
 Require this package with composer:
 ```
-composer require mews/captcha
+composer require imnpc/captcha
 ```
 
 Update your packages with ```composer update``` or install with ```composer install```.
